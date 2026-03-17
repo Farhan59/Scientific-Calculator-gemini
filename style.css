@@ -1,0 +1,64 @@
+/* Skeuomorphic Button Styles */
+.calc-btn {
+    position: relative;
+    height: 35px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.05s;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.btn-black {
+    background: #1f2937;
+    color: white;
+    box-shadow: 0 4px 0 #000, 0 6px 8px rgba(0,0,0,0.3);
+}
+
+.btn-white {
+    background: #f3f4f6;
+    color: #1f2937;
+    box-shadow: 0 4px 0 #9ca3af, 0 6px 8px rgba(0,0,0,0.3);
+}
+
+.calc-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #000;
+}
+
+/* Secondary labels for Shift/Alpha */
+.btn-container::before {
+    content: attr(data-shift);
+    position: absolute;
+    top: -12px;
+    left: 2px;
+    font-size: 8px;
+    color: #d97706; /* Yellow-600 */
+    font-weight: 800;
+}
+
+.btn-container::after {
+    content: attr(data-alpha);
+    position: absolute;
+    top: -12px;
+    right: 2px;
+    font-size: 8px;
+    color: #dc2626; /* Red-600 */
+    font-weight: 800;
+}
+
+.btn-container {
+    position: relative;
+}
+
+/* LCD Glass Effect */
+.lcd-screen::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 50%);
+    pointer-events: none;
+}

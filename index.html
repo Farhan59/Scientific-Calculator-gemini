@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Scientific Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+</head>
+
+<body class="bg-zinc-900 flex items-center justify-center min-h-screen p-4">
+
+    <div class="flex flex-col lg:flex-row gap-12 items-center max-w-6xl w-full">
+
+        <div
+            class="calculator-body relative w-[380px] bg-[#d1d5db] rounded-[50px] p-8 shadow-2xl border-x-[6px] border-b-[12px] border-gray-400">
+            <h1 class="text-center font-bold text-gray-600 text-xs tracking-[0.2em] mb-4 uppercase">Scientific
+                Calculator</h1>
+
+            <div
+                class="lcd-screen relative bg-[#9db0a0] h-32 rounded-lg border-4 border-zinc-800 p-3 shadow-inner overflow-hidden flex flex-col justify-between font-mono">
+                <div id="indicators" class="flex gap-2 text-[10px] text-zinc-800 font-bold h-4">
+                    <span id="shift-ind" class="opacity-0">S</span>
+                    <span id="alpha-ind" class="opacity-0">A</span>
+                    <span id="m-ind" class="opacity-10">M</span>
+                </div>
+                <div id="display-input" class="text-right text-xl text-zinc-900 truncate">0</div>
+                <div id="display-result" class="text-right text-2xl text-zinc-900 font-bold"></div>
+            </div>
+
+            <div class="flex justify-center my-6">
+                <div
+                    class="nav-wheel w-24 h-24 rounded-full bg-zinc-300 shadow-lg flex items-center justify-center border-2 border-zinc-400 relative">
+                    <button class="absolute top-1 text-zinc-600 active:scale-95"><i
+                            class="fa-solid fa-caret-up"></i></button>
+                    <button class="absolute bottom-1 text-zinc-600 active:scale-95"><i
+                            class="fa-solid fa-caret-down"></i></button>
+                    <button class="absolute left-1 text-zinc-600 active:scale-95"><i
+                            class="fa-solid fa-caret-left"></i></button>
+                    <button class="absolute right-1 text-zinc-600 active:scale-95"><i
+                            class="fa-solid fa-caret-right"></i></button>
+                    <div class="w-12 h-12 rounded-full border border-zinc-400 bg-zinc-200"></div>
+                </div>
+            </div>
+
+            <div id="keypad" class="grid grid-cols-5 gap-3">
+            </div>
+        </div>
+
+        <div
+            class="back-panel w-[340px] bg-zinc-800 rounded-2xl p-6 border-2 border-zinc-700 shadow-2xl text-zinc-400 text-[10px] font-mono">
+            <h2 class="text-center text-zinc-500 border-b border-zinc-700 pb-2 mb-4">QUICK REFERENCE GUIDE</h2>
+            <div class="space-y-4">
+                <div>
+                    <p class="text-yellow-600 font-bold mb-1 underline">UNIT CONVERSION (SHIFT 8)</p>
+                    <div class="grid grid-cols-2 gap-x-4">
+                        <span>01: in → cm</span> <span>02: cm → in</span>
+                        <span>03: ft → m</span> <span>04: m → ft</span>
+                    </div>
+                </div>
+                <div>
+                    <p class="text-yellow-600 font-bold mb-1 underline">CONSTANTS (SHIFT 7)</p>
+                    <div class="grid grid-cols-2 gap-x-4">
+                        <span>01: mp (Proton)</span> <span>02: mn (Neutron)</span>
+                        <span>06: h (Planck)</span> <span>28: c (Light)</span>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-4 border-t border-zinc-700 text-center opacity-50">
+                MADE FOR SCIENTIFIC USE ONLY
+            </div>
+        </div>
+    </div>
+    <footer class="mt-8 text-zinc-600 text-[10px] text-center uppercase tracking-widest">
+        System Architecture: Gemini AI & Farhan Rabby <br>
+        Version 1.0.2 
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
